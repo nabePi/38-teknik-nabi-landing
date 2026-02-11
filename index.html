@@ -110,7 +110,7 @@
         }
     </style>
 </head>
-<body class="font-poppins bg-islamic-50 text-gray-800 overflow-x-hidden">
+<body class="font-poppins bg-islamic-50 text-gray-800 overflow-x-hidden max-w-full">
     <!-- Urgency Bar -->
     <div class="bg-gradient-to-r from-red-600 via-red-700 to-red-800 text-white py-2 px-4 text-center relative overflow-hidden">
         <div class="shimmer absolute inset-0"></div>
@@ -152,7 +152,7 @@
         <div class="absolute inset-0 opacity-10" style="background-image: url('data:image/svg+xml,%3Csvg width=\'100\' height=\'100\' viewBox=\'0 0 100 100\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cpath d=\'M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z\' fill=\'%23f59e0b\' fill-opacity=\'0.3\' fill-rule=\'evenodd\'/%3E%3C/svg%3E');"></div>
         
         <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-20">
-            <div class="grid lg:grid-cols-2 gap-12 items-center">
+            <div class="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
                 <!-- Left Content -->
                 <div class="text-center lg:text-left">
                     <!-- Badge -->
@@ -198,22 +198,22 @@
                     </div>
 
                     <!-- Price Display -->
-                    <div class="flex items-center justify-center lg:justify-start gap-4 mb-8">
-                        <div class="text-gray-400">
-                            <p class="text-sm">Harga Normal</p>
-                            <p class="text-2xl line-through">Rp75.000</p>
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3 sm:gap-4 mb-8">
+                        <div class="text-gray-400 text-center sm:text-left">
+                            <p class="text-xs sm:text-sm">Harga Normal</p>
+                            <p class="text-xl sm:text-2xl line-through">Rp75.000</p>
                         </div>
-                        <div class="price-tag px-6 py-3 text-white">
-                            <p class="text-xs opacity-90">Harga Promo</p>
-                            <p class="text-4xl font-extrabold">Rp10.000</p>
+                        <div class="price-tag px-4 sm:px-6 py-2 sm:py-3 text-white">
+                            <p class="text-[10px] sm:text-xs opacity-90">Harga Promo</p>
+                            <p class="text-3xl sm:text-4xl font-extrabold">Rp10.000</p>
                         </div>
-                        <div class="bg-red-600 text-white px-3 py-1 rounded text-sm font-bold">
+                        <div class="bg-red-600 text-white px-2 sm:px-3 py-1 rounded text-xs sm:text-sm font-bold">
                             -87%
                         </div>
                     </div>
 
                     <!-- CTA Button -->
-                    <button onclick="scrollToForm()" class="pulse-gold w-full lg:w-auto bg-gradient-to-r from-gold-500 via-gold-400 to-gold-500 hover:from-gold-400 hover:via-gold-300 hover:to-gold-400 text-islamic-950 font-extrabold text-xl py-5 px-12 rounded-xl transition-all duration-300 transform hover:scale-105 shadow-2xl shadow-gold-500/30">
+                    <button onclick="scrollToForm()" class="pulse-gold w-full lg:w-auto bg-gradient-to-r from-gold-500 via-gold-400 to-gold-500 hover:from-gold-400 hover:via-gold-300 hover:to-gold-400 text-islamic-950 font-extrabold text-base sm:text-lg md:text-xl py-4 sm:py-5 px-6 sm:px-12 rounded-xl transition-all duration-300 transform hover:scale-105 shadow-2xl shadow-gold-500/30">
                         <i class="fas fa-shopping-cart mr-3"></i>
                         PESAN SEKARANG - Cuma Rp10.000!
                     </button>
@@ -223,51 +223,22 @@
                     </p>
                 </div>
 
-                <!-- Right Content - Book Mockup -->
-                <div class="relative flex justify-center">
-                    <!-- Ribbon -->
-                    <div class="ribbon">TERLARIS</div>
-                    
+                <!-- Right Content - Book Image -->
+                <div class="relative flex justify-center px-4">
                     <!-- Decorative circles -->
-                    <div class="absolute w-96 h-96 bg-gold-500/20 rounded-full blur-3xl -top-10 -right-10"></div>
-                    <div class="absolute w-72 h-72 bg-gold-400/10 rounded-full blur-2xl bottom-0 -left-10"></div>
+                    <div class="absolute w-72 h-72 md:w-96 md:h-96 bg-gold-500/20 rounded-full blur-3xl -top-10 -right-10 pointer-events-none"></div>
+                    <div class="absolute w-56 h-56 md:w-72 md:h-72 bg-gold-400/10 rounded-full blur-2xl bottom-0 -left-10 pointer-events-none"></div>
                     
-                    <!-- Book Cover -->
-                    <div class="relative">
-                        <div class="book-shadow relative bg-gradient-to-br from-islamic-800 via-islamic-900 to-islamic-950 rounded-r-lg w-72 md:w-80 lg:w-96 aspect-[3/4] overflow-hidden">
-                            <!-- Book Spine Effect -->
-                            <div class="absolute left-0 top-0 bottom-0 w-4 bg-gradient-to-r from-black/40 to-transparent"></div>
-                            
-                            <!-- Book Content -->
-                            <div class="h-full flex flex-col items-center justify-center p-8 text-center relative">
-                                <!-- Ornaments -->
-                                <div class="absolute top-4 left-4 right-4 h-16 border border-gold-500/30 rounded-t-lg"></div>
-                                <div class="absolute bottom-4 left-4 right-4 h-16 border border-gold-500/30 rounded-b-lg"></div>
-                                
-                                <!-- Islamic Pattern Top -->
-                                <div class="text-gold-400/60 text-4xl mb-4">❋ ❋ ❋</div>
-                                
-                                <!-- Title -->
-                                <div class="bg-gradient-to-br from-gold-600/20 to-gold-800/20 border-2 border-gold-500/50 rounded-lg p-6 mb-4">
-                                    <p class="text-gold-300 text-sm mb-2 font-amiri">Buku Panduan Praktis</p>
-                                    <h2 class="text-5xl md:text-6xl font-bold text-gold-400 mb-2">38</h2>
-                                    <p class="text-2xl font-bold text-white leading-tight">Teknik Nabi</p>
-                                    <p class="text-gold-200 text-lg mt-2">dalam Mengoreksi</p>
-                                    <p class="text-gold-200 text-lg">Kesalahan Orang</p>
-                                </div>
-                                
-                                <!-- Author -->
-                                <p class="text-gray-400 text-sm mt-4">Penulis: Ustadz Muhammad Al-Baakistany</p>
-                                
-                                <!-- Islamic Pattern Bottom -->
-                                <div class="text-gold-400/60 text-4xl mt-4">❋ ❋ ❋</div>
-                            </div>
-                        </div>
+                    <!-- Book Image -->
+                    <div class="relative max-w-[280px] md:max-w-[320px] lg:max-w-[380px]">
+                        <img src="buku-38-teknik-nabi.jpg" alt="Buku 38 Teknik Nabi dalam Mengoreksi Kesalahan Orang" 
+                            class="w-full h-auto rounded-lg book-shadow"
+                            style="filter: drop-shadow(0 25px 50px rgba(0,0,0,0.5));">
                         
                         <!-- Stock Badge -->
-                        <div class="absolute -bottom-4 -right-4 bg-red-600 text-white px-4 py-2 rounded-lg shadow-lg animate-pulse">
-                            <p class="text-xs font-semibold">SISA STOK</p>
-                            <p class="text-2xl font-bold">97</p>
+                        <div class="absolute -bottom-3 -right-3 md:-bottom-4 md:-right-4 bg-red-600 text-white px-3 py-1.5 md:px-4 md:py-2 rounded-lg shadow-lg animate-pulse">
+                            <p class="text-[10px] md:text-xs font-semibold">SISA STOK</p>
+                            <p class="text-lg md:text-2xl font-bold">97</p>
                         </div>
                     </div>
                 </div>
