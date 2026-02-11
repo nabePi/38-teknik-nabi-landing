@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="38 Teknik Nabi dalam Mengoreksi Kesalahan Orang - Buku panduan praktis berdasarkan sunnah. Promo terbatas hanya Rp10.000!">
+    <title>38 Teknik Nabi - Promo Terbatas | Hanya Rp10.000</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'islamic': {
+                            50: '#fdf8f6',
+                            100: '#f9ebe5',
+                            200: '#f3d5c9',
+                            300: '#eab5a3',
+                            400: '#de8e75',
+                            500: '#d2694a',
+                            600: '#c44f2d',
+                            700: '#a33e21',
+                            800: '#85351e',
+                            900: '#6d2f1b',
+                            950: '#3b150a',
+                        },
+                        'gold': {
+                            50: '#fffbeb',
+                            100: '#fef3c7',
+                            200: '#fde68a',
+                            300: '#fcd34d',
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                            700: '#b45309',
+                            800: '#92400e',
+                            900: '#78350f',
+                            950: '#451a03',
+                        }
+                    },
+                    fontFamily: {
+                        'amiri': ['Amiri', 'serif'],
+                        'poppins': ['Poppins', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .arabic-decoration {
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23f59e0b' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+        .pulse-gold {
+            animation: pulse-gold 2s infinite;
+        }
+        @keyframes pulse-gold {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.7); }
+            50% { box-shadow: 0 0 0 15px rgba(245, 158, 11, 0); }
+        }
+        .shimmer {
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+            background-size: 200% 100%;
+            animation: shimmer 2s infinite;
+        }
+        @keyframes shimmer {
+            0% { background-position: -200% 0; }
+            100% { background-position: 200% 0; }
+        }
+        .countdown-box {
+            background: linear-gradient(135deg, #451a03 0%, #78350f 100%);
+        }
+        .book-shadow {
+            box-shadow: 
+                0 25px 50px -12px rgba(0, 0, 0, 0.5),
+                0 0 0 1px rgba(245, 158, 11, 0.3),
+                inset 0 1px 0 rgba(255,255,255,0.1);
+        }
+        .scrolling-banner {
+            animation: scroll 20s linear infinite;
+        }
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .ribbon {
+            position: absolute;
+            top: 20px;
+            right: -35px;
+            transform: rotate(45deg);
+            background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%);
+            color: white;
+            padding: 8px 40px;
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+            z-index: 10;
+        }
+        .price-tag {
+            background: linear-gradient(135deg, #f59e0b 0%, #d97706 50%, #b45309 100%);
+            position: relative;
+            clip-path: polygon(0 0, 100% 0, 95% 100%, 5% 100%);
+        }
+        .stock-counter {
+            background: linear-gradient(90deg, #fef3c7 0%, #fde68a 100%);
+        }
+    </style>
+</head>
+<body class="font-poppins bg-islamic-50 text-gray-800 overflow-x-hidden">
+    <!-- Urgency Bar -->
+    <div class="bg-gradient-to-r from-red-600 via-red-700 to-red-800 text-white py-2 px-4 text-center relative overflow-hidden">
+        <div class="shimmer absolute inset-0"></div>
+        <p class="relative z-10 text-sm md:text-base font-semibold">
+            <i class="fas fa-fire mr-2 animate-pulse"></i>
+            ⚠️ PROMO SPESIAL: Hanya <span class="font-bold underline">97 BUKU TERSISA</span> — Berakhir Dalam:
+            <span id="countdown" class="font-mono font-bold ml-2 text-yellow-300">04:59:59</span>
+            <i class="fas fa-fire ml-2 animate-pulse"></i>
+        </p>
+    </div>
+
+    <!-- Sticky Stock Counter -->
+    <div id="sticky-stock" class="fixed bottom-0 left-0 right-0 bg-white border-t border-gold-200 shadow-lg z-50 transform translate-y-full transition-transform duration-300">
+        <div class="max-w-4xl mx-auto px-4 py-3 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-14 bg-islamic-800 rounded overflow-hidden">
+                    <div class="w-full h-full flex items-center justify-center text-white text-xs font-bold">38</div>
+                </div>
+                <div>
+                    <p class="text-xs text-gray-500">Harga Promo</p>
+                    <p class="text-lg font-bold text-red-600">Rp10.000</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-4">
+                <div class="stock-counter px-4 py-2 rounded-lg border border-gold-400">
+                    <p class="text-xs text-gold-800 font-semibold">Tersisa <span class="text-red-600 font-bold text-lg">97</span> buku</p>
+                </div>
+                <button onclick="scrollToForm()" class="pulse-gold bg-gradient-to-r from-gold-500 to-gold-600 hover:from-gold-600 hover:to-gold-700 text-white font-bold py-3 px-6 rounded-lg transition-all duration-300 transform hover:scale-105">
+                    Pesan Sekarang
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen arabic-decoration overflow-hidden">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 bg-gradient-to-br from-islamic-900 via-islamic-800 to-islamic-950"></div>
+        <div class="absolute inset-0 opacity-10" style="background-image: url('data:image/svg+xml,%3Csvg width=\'100\' height=\'100\' viewBox=\'0 0 100 100\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cpath d=\'M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z\' fill=\'%23f59e0b\' fill-opacity=\'0.3\' fill-rule=\'evenodd\'/%3E%3C/svg%3E');"></div>
+        
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-20">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Left Content -->
+                <div class="text-center lg:text-left">
+                    <!-- Badge -->
+                    <div class="inline-flex items-center gap-2 bg-gold-500/20 border border-gold-400/50 rounded-full px-4 py-2 mb-6">
+                        <i class="fas fa-star text-gold-400"></i>
+                        <span class="text-gold-300 text-sm font-semibold">Bestseller - 50,000+ Terjual</span>
+                    </div>
+
+                    <!-- Headline -->
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6">
+                        <span class="block text-gold-400">38 Teknik Nabi</span>
+                        <span class="block">dalam Mengoreksi</span>
+                        <span class="block">Kesalahan Orang</span>
+                    </h1>
+
+                    <!-- Subheadline -->
+                    <p class="text-xl text-gray-300 mb-8 leading-relaxed">
+                        Pelajari <span class="text-gold-400 font-semibold">seni dakwah yang penuh hikmah</span> dari Rasulullah ﷺ. 
+                        Koreksi tanpa menyakiti, nasehat tanpa menjatuhkan, tapi tetap tegas dan berhasil.
+                    </p>
+
+                    <!-- Pain Points -->
+                    <div class="bg-white/5 backdrop-blur-sm rounded-xl p-6 mb-8 border border-white/10">
+                        <p class="text-gold-300 font-semibold mb-4 text-sm uppercase tracking-wider">Apakah Anda Mengalami Ini?</p>
+                        <ul class="space-y-3 text-gray-300">
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-times-circle text-red-400 mt-1"></i>
+                                <span>Ingin mengoreksi kesalahan orang lain tapi takut mereka tersinggung?</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-times-circle text-red-400 mt-1"></i>
+                                <span>Nasehat Anda diabaikan bahkan dibenci?</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-times-circle text-red-400 mt-1"></i>
+                                <span>Hubungan rusak gara-gara salah cara menyampaikan?</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-times-circle text-red-400 mt-1"></i>
+                                <span>Bingung cara menegur anak/pasangan agar mereka mau mendengar?</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Price Display -->
+                    <div class="flex items-center justify-center lg:justify-start gap-4 mb-8">
+                        <div class="text-gray-400">
+                            <p class="text-sm">Harga Normal</p>
+                            <p class="text-2xl line-through">Rp75.000</p>
+                        </div>
+                        <div class="price-tag px-6 py-3 text-white">
+                            <p class="text-xs opacity-90">Harga Promo</p>
+                            <p class="text-4xl font-extrabold">Rp10.000</p>
+                        </div>
+                        <div class="bg-red-600 text-white px-3 py-1 rounded text-sm font-bold">
+                            -87%
+                        </div>
+                    </div>
+
+                    <!-- CTA Button -->
+                    <button onclick="scrollToForm()" class="pulse-gold w-full lg:w-auto bg-gradient-to-r from-gold-500 via-gold-400 to-gold-500 hover:from-gold-400 hover:via-gold-300 hover:to-gold-400 text-islamic-950 font-extrabold text-xl py-5 px-12 rounded-xl transition-all duration-300 transform hover:scale-105 shadow-2xl shadow-gold-500/30">
+                        <i class="fas fa-shopping-cart mr-3"></i>
+                        PESAN SEKARANG - Cuma Rp10.000!
+                    </button>
+                    
+                    <p class="text-gray-400 text-sm mt-4">
+                        <i class="fas fa-lock mr-2"></i>Garansi 100% Uang Kembali dalam 7 Hari
+                    </p>
+                </div>
+
+                <!-- Right Content - Book Mockup -->
+                <div class="relative flex justify-center">
+                    <!-- Ribbon -->
+                    <div class="ribbon">TERLARIS</div>
+                    
+                    <!-- Decorative circles -->
+                    <div class="absolute w-96 h-96 bg-gold-500/20 rounded-full blur-3xl -top-10 -right-10"></div>
+                    <div class="absolute w-72 h-72 bg-gold-400/10 rounded-full blur-2xl bottom-0 -left-10"></div>
+                    
+                    <!-- Book Cover -->
+                    <div class="relative">
+                        <div class="book-shadow relative bg-gradient-to-br from-islamic-800 via-islamic-900 to-islamic-950 rounded-r-lg w-72 md:w-80 lg:w-96 aspect-[3/4] overflow-hidden">
+                            <!-- Book Spine Effect -->
+                            <div class="absolute left-0 top-0 bottom-0 w-4 bg-gradient-to-r from-black/40 to-transparent"></div>
+                            
+                            <!-- Book Content -->
+                            <div class="h-full flex flex-col items-center justify-center p-8 text-center relative">
+                                <!-- Ornaments -->
+                                <div class="absolute top-4 left-4 right-4 h-16 border border-gold-500/30 rounded-t-lg"></div>
+                                <div class="absolute bottom-4 left-4 right-4 h-16 border border-gold-500/30 rounded-b-lg"></div>
+                                
+                                <!-- Islamic Pattern Top -->
+                                <div class="text-gold-400/60 text-4xl mb-4">❋ ❋ ❋</div>
+                                
+                                <!-- Title -->
+                                <div class="bg-gradient-to-br from-gold-600/20 to-gold-800/20 border-2 border-gold-500/50 rounded-lg p-6 mb-4">
+                                    <p class="text-gold-300 text-sm mb-2 font-amiri">Buku Panduan Praktis</p>
+                                    <h2 class="text-5xl md:text-6xl font-bold text-gold-400 mb-2">38</h2>
+                                    <p class="text-2xl font-bold text-white leading-tight">Teknik Nabi</p>
+                                    <p class="text-gold-200 text-lg mt-2">dalam Mengoreksi</p>
+                                    <p class="text-gold-200 text-lg">Kesalahan Orang</p>
+                                </div>
+                                
+                                <!-- Author -->
+                                <p class="text-gray-400 text-sm mt-4">Penulis: Ustadz Muhammad Al-Baakistany</p>
+                                
+                                <!-- Islamic Pattern Bottom -->
+                                <div class="text-gold-400/60 text-4xl mt-4">❋ ❋ ❋</div>
+                            </div>
+                        </div>
+                        
+                        <!-- Stock Badge -->
+                        <div class="absolute -bottom-4 -right-4 bg-red-600 text-white px-4 py-2 rounded-lg shadow-lg animate-pulse">
+                            <p class="text-xs font-semibold">SISA STOK</p>
+                            <p class="text-2xl font-bold">97</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <i class="fas fa-chevron-down text-gold-400 text-2xl"></i>
+        </div>
+    </section>
+
+    <!-- Scrolling Testimonials Banner -->
+    <div class="bg-islamic-900 py-4 overflow-hidden border-y border-gold-500/20">
+        <div class="flex whitespace-nowrap">
+            <div class="scrolling-banner flex gap-12 items-center">
+                <div class="flex items-center gap-2 text-gold-300">
+                    <i class="fas fa-star text-gold-400"></i>
+                    <span class="font-semibold">"Buku ini mengubah cara saya berdakwah!" - Ahmad, Jakarta</span>
+                </div>
+                <div class="flex items-center gap-2 text-gold-300">
+                    <i class="fas fa-star text-gold-400"></i>
+                    <span class="font-semibold">"Anak saya jadi lebih nurut setelah saya terapkan tekniknya" - Siti, Surabaya</span>
+                </div>
+                <div class="flex items-center gap-2 text-gold-300">
+                    <i class="fas fa-star text-gold-400"></i>
+                    <span class="font-semibold">"Suami saya terharu dengan cara saya menasihatinya sekarang" - Fatimah, Bandung</span>
+                </div>
+                <div class="flex items-center gap-2 text-gold-300">
+                    <i class="fas fa-star text-gold-400"></i>
+                    <span class="font-semibold">"Wajib punya untuk setiap Muslim!" - Ustadz Abdullah</span>
+                </div>
+                <div class="flex items-center gap-2 text-gold-300">
+                    <i class="fas fa-star text-gold-400"></i>
+                    <span class="font-semibold">"Tekniknya sederhana tapi sangat powerful!" - Rizal, Medan</span>
+                </div>
+                <!-- Duplicate for seamless loop -->
+                <div class="flex items-center gap-2 text-gold-300">
+                    <i class="fas fa-star text-gold-400"></i>
+                    <span class="font-semibold">"Buku ini mengubah cara saya berdakwah!" - Ahmad, Jakarta</span>
+                </div>
+                <div class="flex items-center gap-2 text-gold-300">
+                    <i class="fas fa-star text-gold-400"></i>
+                    <span class="font-semibold">"Anak saya jadi lebih nurut setelah saya terapkan tekniknya" - Siti, Surabaya</span>
+                </div>
+                <div class="flex items-center gap-2 text-gold-300">
+                    <i class="fas fa-star text-gold-400"></i>
+                    <span class="font-semibold">"Suami saya terharu dengan cara saya menasihatinya sekarang" - Fatimah, Bandung</span>
+                </div>
+                <div class="flex items-center gap-2 text-gold-300">
+                    <i class="fas fa-star text-gold-400"></i>
+                    <span class="font-semibold">"Wajib punya untuk setiap Muslim!" - Ustadz Abdullah</span>
+                </div>
+                <div class="flex items-center gap-2 text-gold-300">
+                    <i class="fas fa-star text-gold-400"></i>
+                    <span class="font-semibold">"Tekniknya sederhana tapi sangat powerful!" - Rizal, Medan</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- What You'll Learn Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <span class="text-gold-600 font-semibold text-sm uppercase tracking-wider">Isi Buku</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-islamic-900 mt-2 mb-4">
+                    Apa yang Akan Anda Pelajari?
+                </h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    38 teknik praktis yang bisa langsung Anda terapkan dalam kehidupan sehari-hari
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Card 1 -->
+                <div class="group bg-gradient-to-br from-islamic-50 to-white p-6 rounded-2xl border border-islamic-100 hover:border-gold-400 hover:shadow-xl transition-all duration-300 cursor-pointer">
+                    <div class="w-14 h-14 bg-gold-100 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-heart text-gold-600 text-2xl"></i>
+                    </div>
+                    <h3 class="font-bold text-islamic-900 text-lg mb-2">Teknik Mendahulukan Kasih Sayang</h3>
+                    <p class="text-gray-600 text-sm">Pelajari cara membuka hati lawan bicara sebelum menyampaikan koreksi.</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="group bg-gradient-to-br from-islamic-50 to-white p-6 rounded-2xl border border-islamic-100 hover:border-gold-400 hover:shadow-xl transition-all duration-300 cursor-pointer">
+                    <div class="w-14 h-14 bg-gold-100 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-user-secret text-gold-600 text-2xl"></i>
+                    </div>
+                    <h3 class="font-bold text-islamic-900 text-lg mb-2">Menegur Secara Privat</h3>
+                    <p class="text-gray-600 text-sm">Rahasia Nabi dalam menegur di muka umum vs di tempat rahasia.</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="group bg-gradient-to-br from-islamic-50 to-white p-6 rounded-2xl border border-islamic-100 hover:border-gold-400 hover:shadow-xl transition-all duration-300 cursor-pointer">
+                    <div class="w-14 h-14 bg-gold-100 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-hands-helping text-gold-600 text-2xl"></i>
+                    </div>
+                    <h3 class="font-bold text-islamic-900 text-lg mb-2">Menyentuh Saat Berbicara</h3>
+                    <p class="text-gray-600 text-sm">Kekuatan sentuhan fisik yang halus dalam menyampaikan nasehat.</p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="group bg-gradient-to-br from-islamic-50 to-white p-6 rounded-2xl border border-islamic-100 hover:border-gold-400 hover:shadow-xl transition-all duration-300 cursor-pointer">
+                    <div class="w-14 h-14 bg-gold-100 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-smile-beam text-gold-600 text-2xl"></i>
+                    </div>
+                    <h3 class="font-bold text-islamic-900 text-lg mb-2">Tersenyum Saat Menegur</h3>
+                    <p class="text-gray-600 text-sm">Cara mengoreksi dengan senyuman tanpa mengurangi ketegasan.</p>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="group bg-gradient-to-br from-islamic-50 to-white p-6 rounded-2xl border border-islamic-100 hover:border-gold-400 hover:shadow-xl transition-all duration-300 cursor-pointer">
+                    <div class="w-14 h-14 bg-gold-100 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-balance-scale text-gold-600 text-2xl"></i>
+                    </div>
+                    <h3 class="font-bold text-islamic-900 text-lg mb-2">Menyeimbikan Pujian & Koreksi</h3>
+                    <p class="text-gray-600 text-sm">Rasio sempurna antara memuji kebaikan dan mengoreksi kesalahan.</p>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="group bg-gradient-to-br from-islamic-50 to-white p-6 rounded-2xl border border-islamic-100 hover:border-gold-400 hover:shadow-xl transition-all duration-300 cursor-pointer">
+                    <div class="w-14 h-14 bg-gold-100 rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+                        <i class="fas fa-book-open text-gold-600 text-2xl"></i>
+                    </div>
+                    <h3 class="font-bold text-islamic-900 text-lg mb-2">+32 Teknik Lainnya</h3>
+                    <p class="text-gray-600 text-sm">Lengkap dengan contoh kasus nyata dan doa-doa pendamping.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof / Testimonials -->
+    <section class="py-20 bg-gradient-to-br from-islamic-900 to-islamic-800">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <span class="text-gold-400 font-semibold text-sm uppercase tracking-wider">Testimoni</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-white mt-2">
+                    Apa Kata Pembaca?
+                </h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Testimonial 1 -->
+                <div class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-6">
+                    <div class="flex items-center gap-1 text-gold-400 mb-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-300 mb-6">"Dulu saya sering ribut sama istri gara-gara cara saya menegur. Setelah baca buku ini dan terapkan tekniknya, hubungan kami makin harmonis. Istri saya malah bilang saya berubah jadi lebih lembut."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-12 h-12 bg-gold-500 rounded-full flex items-center justify-center text-islamic-900 font-bold">AR</div>
+                        <div>
+                            <p class="text-white font-semibold">Ahmad Rizky</p>
+                            <p class="text-gray-400 text-sm">Jakarta</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-6">
+                    <div class="flex items-center gap-1 text-gold-400 mb-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-300 mb-6">"Sebagai guru, saya sering kesulitan menegur murid. Buku ini sangat membantu! Murid-murid saya sekarang lebih terbuka menerima koreksi. Bahkan mereka yang paling bandel pun jadi nurut."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-12 h-12 bg-gold-500 rounded-full flex items-center justify-center text-islamic-900 font-bold">SA</div>
+                        <div>
+                            <p class="text-white font-semibold">Siti Aminah</p>
+                            <p class="text-gray-400 text-sm">Surabaya</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-6">
+                    <div class="flex items-center gap-1 text-gold-400 mb-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-300 mb-6">"Saya beli 10 buku untuk dibagikan ke teman-teman pengajian. Semuanya bilang buku ini sangat bermanfaat. Harga Rp10.000 sangat tidak masuk akal untuk ilmu seberharga ini!"</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-12 h-12 bg-gold-500 rounded-full flex items-center justify-center text-islamic-900 font-bold">US</div>
+                        <div>
+                            <p class="text-white font-semibold">Ustadz Slamet</p>
+                            <p class="text-gray-400 text-sm">Bandung</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stats -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-12">
+                <div class="text-center">
+                    <p class="text-4xl font-bold text-gold-400">50K+</p>
+                    <p class="text-gray-400 text-sm">Buku Terjual</p>
+                </div>
+                <div class="text-center">
+                    <p class="text-4xl font-bold text-gold-400">4.9</p>
+                    <p class="text-gray-400 text-sm">Rating Rata-rata</p>
+                </div>
+                <div class="text-center">
+                    <p class="text-4xl font-bold text-gold-400">15K+</p>
+                    <p class="text-gray-400 text-sm">Testimoni Positif</p>
+                </div>
+                <div class="text-center">
+                    <p class="text-4xl font-bold text-gold-400">98%</p>
+                    <p class="text-gray-400 text-sm">Pembeli Puas</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scarcity Section -->
+    <section class="py-16 bg-red-600">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <i class="fas fa-exclamation-triangle text-white text-5xl mb-6 animate-pulse"></i>
+            <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">
+                PERINGATAN: Promo Terbatas!
+            </h2>
+            <p class="text-xl text-red-100 mb-8">
+                Kami hanya mencetak <span class="font-bold text-white underline">500 buku</span> untuk promo ini dan <span class="font-bold text-white">403 sudah terjual!</span>
+            </p>
+            
+            <!-- Progress Bar -->
+            <div class="bg-red-800 rounded-full h-6 mb-4 overflow-hidden">
+                <div class="bg-white h-full rounded-full transition-all duration-1000" style="width: 80.6%"></div>
+            </div>
+            <p class="text-red-100 text-sm mb-8">
+                <span class="font-bold text-white text-xl">97 buku tersisa</span> — Setelah ini harga kembali normal Rp75.000
+            </p>
+
+            <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-6 border border-white/20">
+                <p class="text-white text-lg mb-2">Promo berakhir dalam:</p>
+                <div class="flex justify-center gap-4" id="countdown-large">
+                    <div class="bg-white rounded-lg px-4 py-3">
+                        <p class="text-3xl font-bold text-red-600" id="hours">04</p>
+                        <p class="text-xs text-gray-600">Jam</p>
+                    </div>
+                    <div class="bg-white rounded-lg px-4 py-3">
+                        <p class="text-3xl font-bold text-red-600" id="minutes">59</p>
+                        <p class="text-xs text-gray-600">Menit</p>
+                    </div>
+                    <div class="bg-white rounded-lg px-4 py-3">
+                        <p class="text-3xl font-bold text-red-600" id="seconds">59</p>
+                        <p class="text-xs text-gray-600">Detik</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-20 bg-islamic-50">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <span class="text-gold-600 font-semibold text-sm uppercase tracking-wider">FAQ</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-islamic-900 mt-2">
+                    Pertanyaan yang Sering Diajukan
+                </h2>
+            </div>
+
+            <div class="space-y-4">
+                <!-- FAQ 1 -->
+                <div class="bg-white rounded-xl border border-islamic-100 overflow-hidden">
+                    <button onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between hover:bg-islamic-50 transition-colors">
+                        <span class="font-semibold text-islamic-900">Apakah buku ini cocok untuk pemula?</span>
+                        <i class="fas fa-chevron-down text-gold-500 transition-transform"></i>
+                    </button>
+                    <div class="hidden px-6 pb-4 text-gray-600">
+                        Sangat cocok! Buku ini ditulis dengan bahasa yang mudah dipahami dan dilengkapi dengan contoh kasus nyata dari kehidupan sehari-hari. Setiap teknik dijelaskan langkah demi langkah.
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="bg-white rounded-xl border border-islamic-100 overflow-hidden">
+                    <button onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between hover:bg-islamic-50 transition-colors">
+                        <span class="font-semibold text-islamic-900">Berapa lama pengiriman bukunya?</span>
+                        <i class="fas fa-chevron-down text-gold-500 transition-transform"></i>
+                    </button>
+                    <div class="hidden px-6 pb-4 text-gray-600">
+                        Untuk area Jabodetabek: 1-2 hari kerja. Area luar Jabodetabek: 2-4 hari kerja. Area terpencil: 4-7 hari kerja. Kami menggunakan JNE, J&T, dan SiCepat.
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="bg-white rounded-xl border border-islamic-100 overflow-hidden">
+                    <button onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between hover:bg-islamic-50 transition-colors">
+                        <span class="font-semibold text-islamic-900">Apakah ada garansi?</span>
+                        <i class="fas fa-chevron-down text-gold-500 transition-transform"></i>
+                    </button>
+                    <div class="hidden px-6 pb-4 text-gray-600">
+                        Ya! Kami memberikan garansi uang kembali 100% dalam 7 hari jika Anda tidak puas dengan buku ini. Tidak perlu alasan, cukup hubungi kami dan uang Anda dikembalikan.
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="bg-white rounded-xl border border-islamic-100 overflow-hidden">
+                    <button onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between hover:bg-islamic-50 transition-colors">
+                        <span class="font-semibold text-islamic-900">Apakah bisa beli lebih dari 1 buku?</span>
+                        <i class="fas fa-chevron-down text-gold-500 transition-transform"></i>
+                    </button>
+                    <div class="hidden px-6 pb-4 text-gray-600">
+                        Bisa! Banyak pembeli yang membeli 5-10 buku untuk dibagikan ke keluarga, teman, atau jamaah pengajian. Diskon Rp10.000 masih berlaku untuk setiap buku.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Form Section -->
+    <section id="order-form" class="py-20 bg-gradient-to-br from-islamic-900 to-islamic-800">
+        <div class="max-w-2xl mx-auto px-4">
+            <div class="bg-white rounded-3xl shadow-2xl overflow-hidden">
+                <!-- Header -->
+                <div class="bg-gradient-to-r from-gold-500 to-gold-600 p-6 text-center">
+                    <h2 class="text-2xl font-bold text-islamic-900">Pesan Sekarang</h2>
+                    <p class="text-islamic-800">Isi data di bawah untuk mengamankan buku Anda</p>
+                </div>
+
+                <!-- Form -->
+                <div class="p-6 md:p-8">
+                    <!-- Stock Warning -->
+                    <div class="bg-red-50 border border-red-200 rounded-xl p-4 mb-6 flex items-center gap-3">
+                        <i class="fas fa-exclamation-circle text-red-500 text-xl"></i>
+                        <div>
+                            <p class="text-red-700 font-semibold text-sm">Segera! Hanya tersisa 97 buku</p>
+                            <p class="text-red-600 text-xs">17 orang sedang melihat halaman ini sekarang</p>
+                        </div>
+                    </div>
+
+                    <form id="checkout-form" onsubmit="handleSubmit(event)">
+                        <!-- Phone Number -->
+                        <div class="mb-4">
+                            <label class="block text-gray-700 font-semibold mb-2">
+                                Nomor WhatsApp <span class="text-red-500">*</span>
+                            </label>
+                            <div class="relative">
+                                <span class="absolute left-4 top-1/2 -translate-y-1/2 text-gray-500 font-semibold">+62</span>
+                                <input type="tel" name="phone" required 
+                                    placeholder="81234567890" 
+                                    class="w-full pl-14 pr-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-gold-400 focus:border-transparent outline-none transition-all"
+                                    oninput="this.value = this.value.replace(/[^0-9]/g, '')">
+                            </div>
+                            <p class="text-gray-500 text-xs mt-1">Contoh: 81234567890 (tanpa 0 di depan)</p>
+                        </div>
+
+                        <!-- Address -->
+                        <div class="mb-4">
+                            <label class="block text-gray-700 font-semibold mb-2">
+                                Alamat Lengkap <span class="text-red-500">*</span>
+                            </label>
+                            <textarea name="address" required rows="3" 
+                                placeholder="Jalan, RT/RW, Kelurahan, Kecamatan, Kota, Kode Pos"
+                                class="w-full px-4 py-3 border border-gray-300 rounded-xl focus:ring-2 focus:ring-gold-400 focus:border-transparent outline-none transition-all resize-none"></textarea>
+                        </div>
+
+                        <!-- Quantity -->
+                        <div class="mb-4">
+                            <label class="block text-gray-700 font-semibold mb-2">
+                                Jumlah Buku <span class="text-red-500">*</span>
+                            </label>
+                            <div class="flex items-center gap-4">
+                                <button type="button" onclick="changeQty(-1)" class="w-12 h-12 bg-gray-100 hover:bg-gray-200 rounded-xl flex items-center justify-center transition-colors">
+                                    <i class="fas fa-minus text-gray-600"></i>
+                                </button>
+                                <input type="number" name="quantity" id="quantity" value="1" min="1" max="10" readonly
+                                    class="w-20 text-center py-3 border border-gray-300 rounded-xl font-bold text-xl">
+                                <button type="button" onclick="changeQty(1)" class="w-12 h-12 bg-gray-100 hover:bg-gray-200 rounded-xl flex items-center justify-center transition-colors">
+                                    <i class="fas fa-plus text-gray-600"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Payment Method -->
+                        <div class="mb-6">
+                            <label class="block text-gray-700 font-semibold mb-2">
+                                Metode Pembayaran <span class="text-red-500">*</span>
+                            </label>
+                            <div class="grid grid-cols-2 gap-4">
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="payment" value="qris" required class="peer hidden">
+                                    <div class="border-2 border-gray-200 peer-checked:border-gold-500 peer-checked:bg-gold-50 rounded-xl p-4 text-center transition-all hover:border-gold-300">
+                                        <i class="fas fa-qrcode text-3xl text-gray-400 peer-checked:text-gold-600 mb-2"></i>
+                                        <p class="font-semibold text-gray-700 peer-checked:text-gold-700">QRIS</p>
+                                        <p class="text-xs text-gray-500">Semua e-wallet</p>
+                                    </div>
+                                </label>
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="payment" value="va" required class="peer hidden">
+                                    <div class="border-2 border-gray-200 peer-checked:border-gold-500 peer-checked:bg-gold-50 rounded-xl p-4 text-center transition-all hover:border-gold-300">
+                                        <i class="fas fa-university text-3xl text-gray-400 peer-checked:text-gold-600 mb-2"></i>
+                                        <p class="font-semibold text-gray-700 peer-checked:text-gold-700">Virtual Account</p>
+                                        <p class="text-xs text-gray-500">Transfer Bank</p>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Order Summary -->
+                        <div class="bg-islamic-50 rounded-xl p-4 mb-6">
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-600">Harga Buku (@)</span>
+                                <span class="font-semibold">Rp10.000</span>
+                            </div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-600">Jumlah</span>
+                                <span class="font-semibold" id="summary-qty">1</span>
+                            </div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-600">Ongkir</span>
+                                <span class="text-green-600 font-semibold">GRATIS</span>
+                            </div>
+                            <div class="border-t border-gray-200 pt-2 mt-2">
+                                <div class="flex justify-between items-center">
+                                    <span class="text-lg font-bold text-islamic-900">TOTAL</span>
+                                    <span class="text-2xl font-bold text-red-600" id="summary-total">Rp10.000</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <button type="submit" id="submit-btn" class="w-full bg-gradient-to-r from-gold-500 to-gold-600 hover:from-gold-600 hover:to-gold-700 text-islamic-900 font-extrabold text-lg py-4 rounded-xl transition-all duration-300 transform hover:scale-[1.02] shadow-lg flex items-center justify-center gap-2">
+                            <i class="fas fa-shopping-cart"></i>
+                            PESAN SEKARANG
+                        </button>
+
+                        <p class="text-center text-gray-500 text-sm mt-4">
+                            <i class="fas fa-lock mr-1"></i> Pembayaran aman & terenkripsi
+                        </p>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Guarantee Box -->
+            <div class="mt-8 bg-white/5 backdrop-blur-sm rounded-2xl p-6 border border-white/10">
+                <div class="flex items-center gap-4">
+                    <div class="w-16 h-16 bg-gold-500 rounded-full flex items-center justify-center flex-shrink-0">
+                        <i class="fas fa-shield-alt text-islamic-900 text-2xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-white font-bold text-lg">Garansi 100% Uang Kembali</h3>
+                        <p class="text-gray-300 text-sm">Jika Anda tidak puas dengan buku ini dalam 7 hari, kami kembalikan uang Anda 100%. Tanpa pertanyaan. Tanpa ribet.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-islamic-950 py-8 border-t border-gold-500/20">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <p class="text-gray-400 text-sm">
+                © 2025 38 Teknik Nabi. Semua hak dilindungi.
+            </p>
+            <p class="text-gray-500 text-xs mt-2">
+                Buku ini ditulis berdasarkan Al-Qur'an dan Sunnah sesuai pemahaman salafush shalih.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Success Modal -->
+    <div id="success-modal" class="fixed inset-0 bg-black/50 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-8 text-center transform scale-95 opacity-0 transition-all duration-300" id="modal-content">
+            <div class="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                <i class="fas fa-check text-green-600 text-3xl"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-islamic-900 mb-2">Pesanan Berhasil!</h3>
+            <p class="text-gray-600 mb-6">Terima kasih telah memesan. Tim kami akan segera menghubungi Anda via WhatsApp untuk konfirmasi pembayaran.</p>
+            <div class="bg-islamic-50 rounded-xl p-4 mb-6">
+                <p class="text-sm text-gray-600">Nomor Pesanan:</p>
+                <p class="text-xl font-bold text-islamic-900" id="order-number">#TRX-001</p>
+            </div>
+            <button onclick="closeModal()" class="w-full bg-gradient-to-r from-gold-500 to-gold-600 text-islamic-900 font-bold py-3 rounded-xl">
+                Tutup
+            </button>
+        </div>
+    </div>
+
+    <script>
+        // Countdown Timer
+        function updateCountdown() {
+            const now = new Date();
+            const endOfDay = new Date();
+            endOfDay.setHours(23, 59, 59, 999);
+            
+            let diff = endOfDay - now;
+            
+            const hours = Math.floor(diff / (1000 * 60 * 60));
+            const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+            
+            // Top countdown
+            document.getElementById('countdown').textContent = 
+                `${String(hours).padStart(2, '0')}:${String(minutes).padStart(2, '0')}:${String(seconds).padStart(2, '0')}`;
+            
+            // Large countdown
+            document.getElementById('hours').textContent = String(hours).padStart(2, '0');
+            document.getElementById('minutes').textContent = String(minutes).padStart(2, '0');
+            document.getElementById('seconds').textContent = String(seconds).padStart(2, '0');
+        }
+        
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+
+        // Sticky Stock Bar
+        window.addEventListener('scroll', function() {
+            const stickyStock = document.getElementById('sticky-stock');
+            const heroSection = document.querySelector('section');
+            const heroBottom = heroSection.offsetTop + heroSection.offsetHeight;
+            
+            if (window.pageYOffset > heroBottom) {
+                stickyStock.classList.remove('translate-y-full');
+            } else {
+                stickyStock.classList.add('translate-y-full');
+            }
+        });
+
+        // Scroll to form
+        function scrollToForm() {
+            document.getElementById('order-form').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Quantity Change
+        function changeQty(delta) {
+            const qtyInput = document.getElementById('quantity');
+            let newQty = parseInt(qtyInput.value) + delta;
+            if (newQty < 1) newQty = 1;
+            if (newQty > 10) newQty = 10;
+            qtyInput.value = newQty;
+            updateSummary();
+        }
+
+        // Update Summary
+        function updateSummary() {
+            const qty = parseInt(document.getElementById('quantity').value);
+            const total = qty * 10000;
+            document.getElementById('summary-qty').textContent = qty;
+            document.getElementById('summary-total').textContent = 'Rp' + total.toLocaleString('id-ID');
+        }
+
+        document.getElementById('quantity').addEventListener('change', updateSummary);
+
+        // FAQ Toggle
+        function toggleFaq(button) {
+            const answer = button.nextElementSibling;
+            const icon = button.querySelector('.fa-chevron-down');
+            
+            if (answer.classList.contains('hidden')) {
+                answer.classList.remove('hidden');
+                icon.style.transform = 'rotate(180deg)';
+            } else {
+                answer.classList.add('hidden');
+                icon.style.transform = 'rotate(0deg)';
+            }
+        }
+
+        // Form Submit
+        function handleSubmit(e) {
+            e.preventDefault();
+            
+            const btn = document.getElementById('submit-btn');
+            const originalText = btn.innerHTML;
+            
+            btn.disabled = true;
+            btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Memproses...';
+            
+            // Simulate processing
+            setTimeout(() => {
+                const orderNum = '#TRX-' + String(Math.floor(Math.random() * 9000) + 1000);
+                document.getElementById('order-number').textContent = orderNum;
+                
+                const modal = document.getElementById('success-modal');
+                const content = document.getElementById('modal-content');
+                
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+                
+                setTimeout(() => {
+                    content.classList.remove('scale-95', 'opacity-0');
+                    content.classList.add('scale-100', 'opacity-100');
+                }, 10);
+                
+                btn.disabled = false;
+                btn.innerHTML = originalText;
+                document.getElementById('checkout-form').reset();
+                updateSummary();
+            }, 1500);
+        }
+
+        // Close Modal
+        function closeModal() {
+            const modal = document.getElementById('success-modal');
+            const content = document.getElementById('modal-content');
+            
+            content.classList.remove('scale-100', 'opacity-100');
+            content.classList.add('scale-95', 'opacity-0');
+            
+            setTimeout(() => {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            }, 300);
+        }
+
+        // Simulate stock decreasing
+        setInterval(() => {
+            const stockElements = document.querySelectorAll('.stock-counter span.text-lg, .absolute .text-2xl');
+            const currentStock = parseInt(stockElements[0]?.textContent || '97');
+            if (currentStock > 10 && Math.random() > 0.7) {
+                const newStock = currentStock - 1;
+                stockElements.forEach(el => el.textContent = newStock);
+            }
+        }, 30000);
+
+        // Meta Pixel Events (for Meta Ads tracking)
+        function initMetaPixel() {
+            // ViewContent event
+            if (typeof fbq !== 'undefined') {
+                fbq('track', 'ViewContent', {
+                    content_name: '38 Teknik Nabi',
+                    content_category: 'Book',
+                    value: 10000,
+                    currency: 'IDR'
+                });
+            }
+        }
+
+        // Track AddToCart when user starts filling form
+        document.querySelector('input[name="phone"]').addEventListener('focus', function() {
+            if (typeof fbq !== 'undefined') {
+                fbq('track', 'AddToCart', {
+                    content_name: '38 Teknik Nabi',
+                    value: 10000,
+                    currency: 'IDR'
+                });
+            }
+        });
+
+        // Track InitiateCheckout when user selects payment
+        document.querySelectorAll('input[name="payment"]').forEach(radio => {
+            radio.addEventListener('change', function() {
+                if (typeof fbq !== 'undefined') {
+                    fbq('track', 'InitiateCheckout', {
+                        content_name: '38 Teknik Nabi',
+                        value: 10000 * parseInt(document.getElementById('quantity').value),
+                        currency: 'IDR'
+                    });
+                }
+            });
+        });
+
+        // Track Purchase on form submit
+        document.getElementById('checkout-form').addEventListener('submit', function() {
+            if (typeof fbq !== 'undefined') {
+                fbq('track', 'Purchase', {
+                    content_name: '38 Teknik Nabi',
+                    value: 10000 * parseInt(document.getElementById('quantity').value),
+                    currency: 'IDR'
+                });
+            }
+        });
+    </script>
+    
+    <!-- Meta Pixel Code (Placeholder - replace with actual pixel ID) -->
+    <script>
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', 'YOUR_PIXEL_ID');
+        fbq('track', 'PageView');
+    </script>
+    <noscript>
+        <img height="1" width="1" style="display:none" 
+        src="https://www.facebook.com/tr?id=YOUR_PIXEL_ID&ev=PageView&noscript=1"/>
+    </noscript>
+</body>
+</html>
